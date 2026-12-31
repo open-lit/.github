@@ -1,0 +1,31 @@
+name: 功能建议
+description: 有新的想法或建议？欢迎告诉我们
+title: "[Feature] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你的建议！提交前请先搜索一下有没有类似的 Issue。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题
+      description: 请描述目前遇到的困难或需求
+      placeholder: 现在使用起来有什么不方便的地方？
+    validations:
+      required: true
+  - type: textarea
+    id: feature
+    attributes:
+      label: 期望的功能
+      description: 你希望我们增加或改进什么功能？
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: 其他补充
+      description: 可以补充截图、参考链接或其他说明（选填）
+    validations:
+      required: false

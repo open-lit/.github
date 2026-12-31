@@ -1,0 +1,52 @@
+name: Bug 报告
+description: 遇到问题时，请告诉我们发生了什么
+title: "[Bug] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先搜索一下有没有重复的 Issue。
+        请不要在 Issue 中填写账号密码、密钥、验证码、学号等个人信息。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么
+      description: 请描述你遇到的问题
+      placeholder: 简单说明一下问题现象
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: 复现步骤
+      description: 请按步骤描述如何复现这个问题
+      placeholder: |
+        1. 打开 ...
+        2. 点击 ...
+        3. 看到 ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected-result
+    attributes:
+      label: 期望结果
+      description: 你原本期望看到什么结果？
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App 版本
+      description: 可以在“关于”或设置页面查看
+      placeholder: 例如：1.2.3
+    validations:
+      required: true
+  - type: input
+    id: device-info
+    attributes:
+      label: 手机型号与系统版本
+      description: 例如：小米 14 / Android 14
+      placeholder: 手机型号 / 系统版本
+    validations:
+      required: true
